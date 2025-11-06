@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XyFox Media - Digital Marketing & Web Development</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg" id="animated-bg"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="logo">XyFox <span>Media</span></div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">Why Choose Us</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="cta-button" onclick="scrollToContact()">Get Your Website Now</button>
+        <div class="mobile-menu" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Grow Your Business Online with XyFox Media</h1>
+            <p>We create websites, run social media ads, and manage your brand to help you grow faster online.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToPricing()">Get Started Today</button>
+                <button class="btn-secondary" onclick="openWhatsApp()">Chat on WhatsApp</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#0055ff" d="M250,100 C350,50 450,150 400,250 C350,350 150,350 100,250 C50,150 150,50 250,100 Z" opacity="0.1"/>
+                <path fill="#0099ff" d="M200,150 C250,100 350,150 300,250 C250,350 150,300 100,250 C50,200 150,200 200,150 Z" opacity="0.1"/>
+                <circle cx="250" cy="200" r="80" fill="url(#gradient)" opacity="0.8"/>
+                <defs>
+                    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0055ff"/>
+                        <stop offset="100%" stop-color="#0099ff"/>
+                    </linearGradient>
+                </defs>
+                <g transform="translate(200, 150)">
+                    <rect x="0" y="0" width="100" height="80" rx="10" fill="white" stroke="#0055ff" stroke-width="2"/>
+                    <rect x="10" y="10" width="80" height="10" rx="5" fill="#0055ff" opacity="0.7"/>
+                    <rect x="10" y="30" width="60" height="5" rx="2.5" fill="#0099ff" opacity="0.7"/>
+                    <rect x="10" y="40" width="50" height="5" rx="2.5" fill="#0099ff" opacity="0.7"/>
+                    <rect x="10" y="50" width="70" height="5" rx="2.5" fill="#0099ff" opacity="0.7"/>
+                    <circle cx="85" cy="65" r="8" fill="#25D366"/>
+                    <path d="M80,62 L85,67 L90,62" fill="none" stroke="white" stroke-width="2"/>
+                </g>
+                <g transform="translate(300, 250)">
+                    <circle cx="0" cy="0" r="40" fill="white" stroke="#0055ff" stroke-width="2"/>
+                    <path d="M-15,-10 L15,-10 L15,10 L-15,10 Z" fill="#0055ff" opacity="0.7"/>
+                    <path d="M-10,15 L10,15 L0,25 Z" fill="#0099ff" opacity="0.7"/>
+                </g>
+                <g transform="translate(150, 280)">
+                    <rect x="-25" y="-15" width="50" height="30" rx="5" fill="white" stroke="#0055ff" stroke-width="2"/>
+                    <circle cx="-10" cy="0" r="5" fill="#0055ff" opacity="0.7"/>
+                    <circle cx="10" cy="0" r="5" fill="#0099ff" opacity="0.7"/>
+                    <line x1="-5" y1="-5" x2="5" y2="5" stroke="#0055ff" stroke-width="2"/>
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-title">
+            <h2>Who We Are</h2>
+        </div>
+        <div class="about">
+            <div class="about-intro">
+                <p>We are a passionate and dedicated team of three professionals working together to help your business grow online.</p>
+                <p>With <span class="experience-badge">2+ Years of Experience</span>, we've helped numerous businesses establish a strong online presence and achieve their digital marketing goals.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="member-name">Ram Krishna Mahato</h3>
+                    <p class="member-role">Website & Advertising Expert</p>
+                    <p class="member-description">Expert in Website Building and Advertising, ensuring your brand stands out with a strong online presence and effective marketing campaigns that drive results.</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="member-name">Harsh Raj</h3>
+                    <p class="member-role">SEO Specialist</p>
+                    <p class="member-description">Our SEO Specialist, focused on ranking your website higher on Google and driving organic traffic to your business through proven optimization strategies.</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3 class="member-name">Nikhil Isaac Natal</h3>
+                    <p class="member-role">Content & Social Media Manager</p>
+                    <p class="member-description">Handles Content Writing and Social Media Management, creating engaging content and managing your online platforms to connect with your audience effectively.</p>
+                </div>
+            </div>
+            <div class="about-intro">
+                <p>Together, we make sure your business not only looks great online but also performs at its best, delivering measurable results that help you grow.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-bg">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>Comprehensive digital solutions to grow your business online</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Website Building</h3>
+                <p>Fast, mobile-friendly, and professional websites that convert visitors into customers.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>SEO Optimization</h3>
+                <p>Rank higher and increase organic visibility with our proven SEO strategies.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-ad"></i>
+                </div>
+                <h3>Facebook & Instagram Ads</h3>
+                <p>Reach your ideal customers with targeted ads that deliver results.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-pen-fancy"></i>
+                </div>
+                <h3>Content Writing</h3>
+                <p>Engaging, SEO-optimized content that tells your brand story effectively.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Social Media Management</h3>
+                <p>Daily posts and growth strategy to build your online presence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us">
+        <div class="section-title">
+            <h2>Why Choose XyFox Media?</h2>
+            <p>We focus on results, quality, and your growth</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3>Fast Delivery</h3>
+                <p>Get your project done on time without compromising on quality.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-indian-rupee-sign"></i>
+                </div>
+                <h3>Affordable Pricing</h3>
+                <p>High quality at budget-friendly rates that deliver maximum ROI.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>24/7 Support</h3>
+                <p>Always here to help with any questions or issues you may have.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Proven Results</h3>
+                <p>Real businesses, real growth - we deliver measurable results.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section-bg">
+        <div class="section-title">
+            <h2>Our Pricing Plans</h2>
+            <p>Choose the plan that fits your business needs</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Basic Plan</h3>
+                <div class="price">₹9,000</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Professional Website Building</li>
+                    <li><i class="fas fa-check"></i> Basic SEO Optimization</li>
+                    <li><i class="fas fa-check"></i> Mobile Responsive Design</li>
+                    <li><i class="fas fa-check"></i> 3 Months Technical Support</li>
+                </ul>
+                <button class="cta-button" onclick="selectPlan('Basic', '₹9,000', 'Professional Website Building, Basic SEO Optimization, Mobile Responsive Design, 3 Months Technical Support')">Select Plan</button>
+            </div>
+            <div class="pricing-card popular">
+                <div class="popular-tag">Most Popular</div>
+                <h3>Advanced Plan</h3>
+                <div class="price">₹5,000</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Facebook & Instagram Ads</li>
+                    <li><i class="fas fa-check"></i> Content Writing (5 Posts)</li>
+                    <li><i class="fas fa-check"></i> Ad Campaign Management</li>
+                    <li><i class="fas fa-check"></i> Performance Analytics</li>
+                </ul>
+                <button class="cta-button" onclick="selectPlan('Advanced', '₹5,000', 'Facebook & Instagram Ads, Content Writing (5 Posts), Ad Campaign Management, Performance Analytics')">Select Plan</button>
+            </div>
+            <div class="pricing-card">
+                <h3>Pro Plan</h3>
+                <div class="price">₹14,000</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Website Building + SEO</li>
+                    <li><i class="fas fa-check"></i> Facebook & Instagram Ads</li>
+                    <li><i class="fas fa-check"></i> Content Writing (10 Posts)</li>
+                    <li><i class="fas fa-check"></i> 6 Months Premium Support</li>
+                </ul>
+                <button class="cta-button" onclick="selectPlan('Pro', '₹14,000', 'Website Building + SEO, Facebook & Instagram Ads, Content Writing (10 Posts), 6 Months Premium Support')">Select Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-title">
+            <h2>Let's Build Something Amazing Together</h2>
+            <p>Get in touch with us to discuss your project</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" required>
+                        <div class="error-message">Please enter a valid email address</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" required pattern="[0-9]{10}">
+                        <div class="error-message">Please enter a valid 10-digit phone number</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message / Project Details</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>Reach out to us through any of these channels</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>xyfoxmedia.io@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>+91 7908162155</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-instagram"></i>
+                        <span>@xyfoxmedia.io</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">XyFox <span style="color: #cce5ff;">Media</span></div>
+            <div class="social-icons">
+                <a href="https://wa.me/917908162155" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://instagram.com/xyfoxmedia.io" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:xyfoxmedia.io@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 XyFox Media. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/917908162155" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
